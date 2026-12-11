@@ -1,0 +1,8 @@
+Book B001 Wiedźmin Sapkowski 1993 fantasy
+Book B002 Algorytmy Cormen 2009 informatyka
+Book B003 Hobbit Tolkien 1937 fantasy
+Reader R001 Anna 2000-07-15 Warszawa
+Loan R001 B001 2025-12-15
+Loan R002 B002 2025-12-10
+Loan R001 B003 2025-12-17
+Reader R002 Marek 1995-10-21 Kraków

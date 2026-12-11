@@ -1,0 +1,5 @@
+wy 2 4
+k 3 7
+Path wy D R U k i
+Path k R U L i k
+i 3 8
