@@ -1,0 +1,12 @@
+Course:MAT101:Wstęp do matematyki:Dr.Sen:6
+Course:INF201:Wstęp do informatyki:Prof. Nowak:4
+Course:FIZ150:Termodynamika:Dr. Kos:5
+Student:S01:Anna Lis:2:Informatyka
+Student:S02:Jan Nowak:1:Matematyka
+Student:S03:Maria Szpak:3:Fizyka
+Enrollment:S01:MAT101:4
+Enrollment:S01:INF201:5
+Enrollment:S02:MAT101:3
+Enrollment:S02:FIZ150:0
+Enrollment:S03:FIZ150:5
+Enrollment:S03:INF201:4
